@@ -42,5 +42,8 @@ server = FastMCP(name="mydocs")
 server.tool(name_or_fn=search_url)
 server.tool(name_or_fn=search_docs)
 
+# para testar sem depender de um LLM podemos usar mcp inspector assim
+#garantirmos que esta funcionando tudo corretamente e se falhar pode ser o LLM que esta com problema
+#uv run fastmcp dev inspector <onde esta o servidor nesse caso src/main>
 if __name__ == "__main__":
     server.run(transport="stdio")
