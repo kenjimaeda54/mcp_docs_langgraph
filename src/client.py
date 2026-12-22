@@ -1,3 +1,4 @@
+import asyncio
 from pathlib import Path
 from fastmcp import Client
 
@@ -27,7 +28,6 @@ async def main():
         print(page)
 
 if __name__   == "__main__":
-    import asyncio
     asyncio.run(main())
 
 
