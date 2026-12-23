@@ -10,6 +10,10 @@ from langchain.mcp import MCPAdapter
 
 load_dotenv()
 
+
+#para usar o http posso apenas substituir o SERVER_DOCS para uma url exemplo abaixo
+#SERVER_DOCS = "http://localhost:8080/mcp"
+#apenas com a mudança acima ja mudou a forma de transportar nosso MCP
 SERVER_DOCS =  Path(__file__).with_name(name="docs_server.py")
 SERVER_LINKS = Path(__file__).with_name(name="links_server.py")
 TOKEN_OPEN_ROUTER = os.getenv("OPENROUTER_API_KEY")
