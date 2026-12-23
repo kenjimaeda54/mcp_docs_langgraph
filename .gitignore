@@ -15,3 +15,6 @@ wheels/
 #idea
 .idea
 .idea/
+
+#infigraph (sessões/índice gerados por ferramenta)
+.infigraph/

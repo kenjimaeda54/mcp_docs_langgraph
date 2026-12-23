@@ -1,7 +1,7 @@
 [project]
 name = "mcp-docs-langgraph"
 version = "0.1.0"
-description = "Add your description here"
+description = "Servidores MCP em FastMCP que indexam a documentação do LangChain e expõem ferramentas de busca e leitura para agentes LangChain/LangGraph via stdio e HTTP."
 readme = "README.md"
 authors = [
     { name = "kenjimaeda54", email = "kenjimaedafamily@gmail.com" }
