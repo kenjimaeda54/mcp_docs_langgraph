@@ -28,3 +28,9 @@ mcp-docs-langgraph = "mcp_docs_langgraph:main"
 #adicinei para deploy no FASTMCP
 [tool.uv]
 package = false
+
+
+#depois de editar
+#roda o comando abaixo
+#uv lock
+#uv sync
