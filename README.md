@@ -36,8 +36,7 @@ src/
 ├── links_server.py   # Servidor MCP de URLs (search_links)
 ├── client.py         # Cliente FastMCP puro, conversa direto via stdio
 ├── agent.py          # Agente LangChain usando MCPAdapter sobre stdio
-├── multi_agent.py    # Agente com ClientGroup (docs + links) e suporte a HTTP
-└── llms-full.txt     # Export local da documentação (cache, 408k linhas)
+└── multi_agent.py    # Agente com ClientGroup (docs + links) e suporte a HTTP
 ```
 
 | Arquivo | Responsabilidade |
@@ -96,7 +95,7 @@ if __name__ == "__main__":
     server.run(transport="stdio")
 ```
 
-> O export local `src/llms-full.txt` pode ser usado como cache em execuções offline — basta apontar `CACHE_FILE` para ele e ler o arquivo em vez de baixar. No deploy no Gateway, o download direto é mantido para não depender de arquivos no pacote.
+> O export `llms-full.txt` é baixado da documentação oficial a cada inicialização e não é versionado neste repositório (está no `.gitignore`).
 
 ### `links_server.py`
 
@@ -243,4 +242,4 @@ O `pyproject.toml` está preparado para deploy: `[tool.uv] package = false` e o 
 
 ## Licença
 
-Defina aqui a licença do projeto (ex.: MIT).
+Este projeto está licenciado sob a licença MIT — veja o arquivo [LICENSE](LICENSE).

@@ -18,3 +18,6 @@ wheels/
 
 #infigraph (sessões/índice gerados por ferramenta)
 .infigraph/
+
+# Export da documentação do LangChain (baixado na inicialização, não versionar)
+llms-full.txt

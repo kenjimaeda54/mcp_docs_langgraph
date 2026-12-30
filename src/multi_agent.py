@@ -45,9 +45,9 @@ async def main():
                     {
                         "role": "user",
                         "content": (
-                            "Use guide_search_docs to find the Python MCP overview "
+                            "Use docs_search_url to find the Python MCP overview "
                             "with the query 'python/langchain/mcp/index'. "
-                            "Pass the URL it returns to links_host. "
+                            "Pass the URL it returns to links_search_links. "
                             "Give me the URL and the hostname."
                         )
                     }

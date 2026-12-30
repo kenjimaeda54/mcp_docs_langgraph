@@ -2,7 +2,7 @@
   "mcpServers": {
     "mydocs": {
       "command": "uv",
-      "args": ["run","src/main.py"]
+      "args": ["run","src/docs_server.py"]
     }
   }
 }

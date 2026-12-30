@@ -17,8 +17,6 @@ dependencies = [
     "python-dotenv>=1.2.4",
 ]
 
-[project.scripts]
-mcp-docs-langgraph = "mcp_docs_langgraph:main"
 
 #apaguei para deploy no FASTMCP
 #[build-system]
